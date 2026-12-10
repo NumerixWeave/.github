@@ -1,3 +1,9 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.png">
+  <img alt="NumerixWeave family: core engine, apps, libraries and tools" src="./assets/banner-light.png" width="100%">
+</picture>
+
 # NumerixWeave
 
 NumerixWeave is a family of Python packages for computational solid mechanics, written in [Taichi](https://www.taichi-lang.org/) so the same code runs on CPU and on NVIDIA GPUs.
